@@ -4,6 +4,10 @@ Writes the forecast to /output/entry.txt (MAKEFUN_OUTPUT_DIR).
 Stdlib only; deterministic output.
 """
 
+# The call in one breath: a battered market bounces on dip-buying, but the
+# ETF money is still walking out the door — so the Christmas target stays a
+# modest $48,000, not a moonshot, with a clear line that would prove it wrong.
+
 import os
 
 ENTRY = (
